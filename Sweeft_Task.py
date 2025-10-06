@@ -7,7 +7,7 @@ API_KEY = "PK3GL0JIIIWREGR3"
 URL = 'https://www.alphavantage.co/query'
 STOCKS = ['AAPL', 'GOOG', 'MSFT']
 FOLDER_NAME  = 'raw_data'
- #  url = f"https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={symbol}&apikey={API_KEY}"
+#  url = f"https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={symbol}&apikey={API_KEY}"
 
 def stock_data(symbol):
     stock = {
